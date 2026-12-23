@@ -88,7 +88,7 @@ nav a:hover{color:var(--y)}
 .rvs blockquote{margin:0;font-size:19px;line-height:1.55;font-weight:600;flex:1}
 .rvs figcaption{font-size:14px;color:#a9a9a9}
 .rvs figcaption b{color:#fff}
-.rvs figcaption a{color:var(--y)}
+.rvs figcaption a{color:var(--y);display:inline-block;padding:10px 0;margin:-10px 0}
 .note{font-size:14px;color:var(--ink2);margin-top:24px}
 .rv .note{color:#9a9a9a}
 
@@ -110,7 +110,7 @@ nav a:hover{color:var(--y)}
 .st .nv{font-size:14px;font-weight:700;color:var(--ink2)}
 .st .ar{color:var(--ink2);font-size:15px}
 .st .tel{font-weight:800;font-size:18px}
-.st .tel a{text-decoration:none}
+.st .tel a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 .st .go{margin-top:auto;padding-top:10px}
 .st .go a{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:var(--bg2);font-weight:700;font-size:15px;text-decoration:none}
 .st .go a:hover{background:var(--y);color:var(--k)}
@@ -157,7 +157,7 @@ footer p{margin:6px 0;max-width:70ch}
   <section class="hero">
     <div class="w">
       <div class="vid">
-        <video id="mv" src="video/main.mp4?v=2" poster="video/poster.jpg" muted loop playsinline preload="metadata" aria-label="타이어블랙홀 소개 영상 (33초, 소리 없음)"></video>
+        <video id="mv" src="video/main.mp4?v=3" poster="video/poster.jpg" muted loop playsinline preload="metadata" aria-label="타이어블랙홀 소개 영상 (33초, 소리 없음)"></video>
         <button type="button" id="mvBtn" aria-pressed="false">일시정지</button>
       </div>
       <div class="txt">
@@ -226,7 +226,7 @@ footer p{margin:6px 0;max-width:70ch}
 <footer>
   <div class="w">
     <span class="logo">타이어<span style="color:var(--y)">블랙홀</span></span>
-    <p>대구·경북 10개 지점 · 현풍 · 화원 · 칠곡 · 팔달 · 유통 · 신암 · 경산(경산IC) · 압량 · 하양 · 영천 · 365일 영업</p>
+    <p>대구·경북 10개 지점 · 현풍 · 화원 · 칠곡 · 팔달 · 유통 · 신암 · 경산 · 압량 · 하양 · 영천 · 365일 영업</p>
     <p>사진은 각 지점이 네이버 플레이스에 올린 매장 사진이며, 차량 번호판은 가렸습니다. 지점 정보는 네이버 플레이스 기준(2026년 12월 확인)입니다. 가격·행사는 지점마다 다를 수 있으니 방문 전 지점에 확인해 주세요.</p>
   </div>
 </footer>
@@ -260,8 +260,8 @@ const RV = [
   ['친절', '펑크나서 들어왔는데 설명도 잘해주시고 매우 친절하시네요', '화원점', '네이버 방문자 리뷰'],
   ['꼼꼼', '꼼꼼하게 점검도 잘해주시고 … 여기만 찾게되는거 같아요', '영천점', '네이버 방문자 리뷰'],
   ['대기 없이', '예약하고 방문해서 대기 없이 바로 타이어 교체해서 편했어요', '칠곡점', '네이버 방문자 리뷰'],
-  ['주말에도', '주말에 열린곳이 있어 다행… 사장님도 친절하셨어요', '경산점(경산IC)', '블로그 후기', 'https://m.blog.naver.com/minjeong327/223086961193'],
-  ['눈으로 확인', '통유리라 내 타이어 작업 … 실시간으로 확인도 가능합니다', '경산점(경산IC)', '블로그 후기', 'https://m.blog.naver.com/s_office3/222073748578'],
+  ['주말에도', '주말에 열린곳이 있어 다행… 사장님도 친절하셨어요', '경산점', '블로그 후기', 'https://m.blog.naver.com/minjeong327/223086961193'],
+  ['눈으로 확인', '통유리라 내 타이어 작업 … 실시간으로 확인도 가능합니다', '경산점', '블로그 후기', 'https://m.blog.naver.com/s_office3/222073748578'],
   ['신속', '친절하고 신속한 정비', '경산점', '네이버 방문자 리뷰']
 ];
 document.getElementById('rvs').innerHTML = RV.map(([k, q, s, c, u]) =>
@@ -289,7 +289,7 @@ function drawStores(area) {
       <div class="bd">
         <h3>${n}</h3>
         <span class="nv">${nv}</span>
-        <span class="ar">${ad}</span>
+        <span class="ar">${ad.replace(/ (\d+)/, '\u00a0$1')}</span>
         <span class="tel"><a href="tel:${tel.replace(/-/g, '')}">${tel}</a></span>
         <span class="go"><a href="${map(id)}" target="_blank" rel="noopener">네이버 지도에서 보기</a></span>
       </div>
