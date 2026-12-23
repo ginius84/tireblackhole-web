@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>타이어블랙홀</title>
+<meta name="claude:search" content="대구·경북 타이어 전문점 체인의 소개 홈페이지. 서비스, 실제 고객 후기, 10개 지점 목록과 지도 연결을 한 페이지에서 보여 준다. 검정 바탕에 노란 포인트, 매장 사진을 크게 쓴 매장 웹사이트·랜딩 페이지.">
+<meta name="description" content="대구·경북 10개 지점 타이어 전문점. 타이어 교체, 3D 휠얼라인먼트, 엔진오일·배터리. 365일 영업, 가까운 지점 전화·지도 안내.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="타이어블랙홀 | 대구·경북 10개 지점 타이어 전문점">
+<meta property="og:description" content="타이어 교체·3D 휠얼라인먼트·엔진오일. 10개 지점 365일 영업.">
+<meta property="og:image" content="og.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta name="theme-color" content="#0A0A0B">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light dark;
+  --y:#FFD400;--k:#0A0A0B;
+  --bg:light-dark(#ffffff,#121214);--bg2:light-dark(#f4f3ef,#1b1b1e);
+  --ink:light-dark(#0A0A0B,#f4f3ef);--ink2:light-dark(#4a4a50,#b9b8b2);
+  --line:light-dark(#e2e0d8,#2c2c31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all}
+img{display:block;max-width:100%}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+h2{font-size:clamp(30px,4.4vw,48px);line-height:1.1;margin:0 0 12px;letter-spacing:-.02em}
+.lead{color:var(--ink2);margin:0 0 36px;max-width:60ch}
+section{padding:88px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:800;text-decoration:none;font-size:17px}
+.btn.y{background:var(--y);color:var(--k)}
+.btn.o{border:2px solid currentColor}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+
+/* 상단 */
+header{position:sticky;top:0;z-index:20;background:rgba(10,10,11,.92);backdrop-filter:blur(8px);color:#fff}
+header .w{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font-weight:900;font-size:22px;letter-spacing:-.03em;text-decoration:none;white-space:nowrap}
+.logo b{color:var(--y)}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+nav a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:8px;color:#ddd}
+nav a:hover{color:var(--y)}
+
+/* 첫 화면 */
+.hero{position:relative;background:var(--k);color:#fff;overflow:hidden;padding:56px 0 64px}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 80% 40%,rgba(255,212,0,.13),transparent 60%)}
+.hero .w{position:relative;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px;align-items:center}
+.vid{order:2;position:relative;border-radius:20px;overflow:hidden;background:#000;aspect-ratio:16/9;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px #2a2a2e}
+.vid video{display:block;width:100%;height:100%;object-fit:cover}
+.vid button{position:absolute;right:12px;bottom:12px;min-width:44px;min-height:44px;padding:0 14px;border:0;border-radius:999px;background:rgba(10,10,11,.72);color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+@media(max-width:900px){.hero{padding:0 0 56px}.hero .w{grid-template-columns:minmax(0,1fr);gap:28px;padding:0}.hero .txt{padding:0 20px}.vid{order:-1;border-radius:0;box-shadow:none}}
+.hero .tag{display:inline-block;background:var(--y);color:var(--k);font-weight:800;font-size:15px;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(40px,4.3vw,62px);line-height:1.02;margin:0 0 18px;letter-spacing:-.035em;font-weight:900}
+.hero h1 b{color:var(--y)}
+.hero p{font-size:clamp(17px,2vw,21px);color:#e8e8e8;margin:0 0 28px;max-width:34em}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#2a2a2e;margin-top:40px;border-radius:16px;overflow:hidden;max-width:720px}
+.facts div{background:rgba(18,18,20,.88);padding:16px 18px}
+.facts strong{display:block;font-size:clamp(24px,3.4vw,34px);color:var(--y);line-height:1.1;font-weight:900}
+.facts span{font-size:14px;color:#cfcfcf}
+
+/* 서비스 */
+.sv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sv article{background:var(--bg2);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.sv img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.sv div{padding:20px 22px 24px}
+.sv h3{margin:0 0 6px;font-size:22px;letter-spacing:-.02em}
+.sv p{margin:0;color:var(--ink2);font-size:16px}
+
+/* 띠 */
+.band{background:var(--y);color:var(--k);padding:44px 0}
+.band .w{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+.band p{margin:0;font-size:clamp(22px,3vw,32px);font-weight:900;letter-spacing:-.02em;line-height:1.25}
+.band .btn{background:var(--k);color:#fff}
+
+/* 후기 */
+.rv{background:var(--k);color:#fff}
+.rv .lead{color:#bdbdbd}
+.rvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rvs figure{margin:0;background:#18181b;border:1px solid #2c2c31;border-radius:20px;padding:26px 24px;display:flex;flex-direction:column;gap:18px}
+.rvs .k{font-size:15px;font-weight:800;color:var(--k);background:var(--y);align-self:flex-start;padding:4px 12px;border-radius:999px}
+.rvs blockquote{margin:0;font-size:19px;line-height:1.55;font-weight:600;flex:1}
+.rvs figcaption{font-size:14px;color:#a9a9a9}
+.rvs figcaption b{color:#fff}
+.rvs figcaption a{color:var(--y)}
+.note{font-size:14px;color:var(--ink2);margin-top:24px}
+.rv .note{color:#9a9a9a}
+
+/* 지점 */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chips button{font:inherit;font-size:16px;font-weight:700;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--k);border-color:var(--k);color:var(--y)}
+:root[data-theme=dark] .chips button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:var(--k)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .chips button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:var(--k)}}
+.st{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
+@media(min-width:1100px){.st{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(min-width:601px) and (max-width:1099px){.st{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.st article{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--bg);display:flex;flex-direction:column}
+.st .ph{aspect-ratio:16/10;background:var(--k);position:relative;overflow:hidden}
+.st .ph img{width:100%;height:100%;object-fit:cover}
+.st .ph .no{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--y);font-weight:900;font-size:28px;letter-spacing:-.02em;background:radial-gradient(circle at 50% 50%,#1d1d21 0,#1d1d21 30%,#0A0A0B 31%,#0A0A0B 40%,#1d1d21 41%,#1d1d21 52%,#0A0A0B 53%)}
+.st .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.st h3{margin:0;font-size:21px;letter-spacing:-.02em}
+.st .nv{font-size:14px;font-weight:700;color:var(--ink2)}
+.st .ar{color:var(--ink2);font-size:15px}
+.st .tel{font-weight:800;font-size:18px}
+.st .tel a{text-decoration:none}
+.st .go{margin-top:auto;padding-top:10px}
+.st .go a{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:var(--bg2);font-weight:700;font-size:15px;text-decoration:none}
+.st .go a:hover{background:var(--y);color:var(--k)}
+
+/* 이용 안내 */
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
+.how li{list-style:none;background:var(--bg2);border-radius:20px;padding:24px}
+.how b{display:block;font-size:20px;margin-bottom:6px}
+.how p{margin:0;color:var(--ink2);font-size:16px}
+.how li::before{counter-increment:s;content:counter(s);display:inline-flex;width:36px;height:36px;border-radius:50%;background:var(--y);color:var(--k);font-weight:900;align-items:center;justify-content:center;margin-bottom:14px}
+.how{padding:0;margin:0}
+
+footer{background:var(--k);color:#bdbdbd;padding:48px 0 56px;font-size:14px}
+footer .logo{color:#fff;font-size:26px;display:inline-block;margin-bottom:12px}
+footer p{margin:6px 0;max-width:70ch}
+
+@media(max-width:900px){.sv,.rvs,.how{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){
+  section{padding:64px 0}
+  .sv,.rvs,.how{grid-template-columns:minmax(0,1fr)}
+  .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .facts div{padding:12px}
+  .facts span{font-size:13px}
+  nav a{padding:10px 8px;font-size:14px}
+  header .w{gap:8px}
+  .logo{font-size:19px}
+  .sv img{aspect-ratio:16/9}
+}
+@media(max-width:430px){nav a:first-child,nav a:last-child{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="w">
+    <a class="logo" href="#top">타이어<b>블랙홀</b></a>
+    <nav aria-label="메뉴">
+      <a href="#service">서비스</a><a href="#review">고객 후기</a><a href="#stores">지점 찾기</a><a href="#visit">이용 안내</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="w">
+      <div class="vid">
+        <video id="mv" src="video/main.mp4" poster="video/poster.jpg" muted loop playsinline preload="metadata" aria-label="타이어블랙홀 소개 영상 (30초, 소리 없음)"></video>
+        <button type="button" id="mvBtn" aria-pressed="false">일시정지</button>
+      </div>
+      <div class="txt">
+      <span class="tag">대구·경북 타이어 전문점</span>
+      <h1>타이어 고민은<br><b>블랙홀</b>에 맡기세요</h1>
+      <p>국산·수입 타이어 교체부터 3D 휠얼라인먼트, 엔진오일·배터리까지. 가까운 지점에서 한 번에 봐 드립니다.</p>
+      <div class="cta">
+        <a class="btn y" href="#stores">가까운 지점 찾기</a>
+        <a class="btn o" href="#service">서비스 보기</a>
+      </div>
+      <div class="facts">
+        <div><strong>10곳</strong><span>대구·경산·영천</span></div>
+        <div><strong>365일</strong><span>매일 영업</span></div>
+        <div><strong>전 브랜드</strong><span>국산·수입</span></div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="w">
+      <h2>타이어부터 정비까지, 한 자리에서</h2>
+      <p class="lead">차를 맡기는 동안 대기실에서 쉬고 계시면, 작업이 끝나는 대로 설명해 드립니다.</p>
+      <div class="sv" id="sv"></div>
+    </div>
+  </section>
+
+  <div class="band">
+    <div class="w">
+      <p>10개 지점 모두 365일 문을 엽니다.<br>주말·공휴일에도 편하게 오세요.</p>
+      <a class="btn" href="#stores">가까운 지점 찾기</a>
+    </div>
+  </div>
+
+  <section id="review" class="rv">
+    <div class="w">
+      <h2>다녀가신 분들이 남긴 말</h2>
+      <p class="lead">네이버 방문자 리뷰와 블로그 후기에서 그대로 옮겼습니다. 작성자 정보는 싣지 않았습니다.</p>
+      <div class="rvs" id="rvs"></div>
+      <p class="note">후기 확인일 2026년 12월 4일 · 긴 문장은 가운데를 “…”로 줄였습니다.</p>
+    </div>
+  </section>
+
+  <section id="stores">
+    <div class="w">
+      <h2>가까운 타이어블랙홀 찾기</h2>
+      <p class="lead">10개 지점 모두 365일 영업합니다. 전화번호를 누르면 바로 연결되고, 지도 버튼은 네이버 지도로 이어집니다.</p>
+      <div class="chips" role="group" aria-label="지역 고르기" id="chips"></div>
+      <div class="st" id="st"></div>
+    </div>
+  </section>
+
+  <section id="visit" style="background:var(--bg2)">
+    <div class="w">
+      <h2>이렇게 오시면 빠릅니다</h2>
+      <p class="lead">처음 오시는 분도 기다리는 시간 없이 맡기실 수 있게 정리했습니다.</p>
+      <ol class="how">
+        <li><b>지점에 전화로 예약</b><p>원하는 시간에 바로 작업에 들어갈 수 있습니다. 차종과 타이어 크기(옆면 숫자)를 알려 주시면 재고도 미리 확인해 드립니다.</p></li>
+        <li><b>방문해서 점검</b><p>마모 상태, 공기압, 얼라인먼트를 함께 보고 꼭 필요한 작업만 말씀드립니다.</p></li>
+        <li><b>작업 후 설명</b><p>교체한 타이어와 다음 점검 시기를 알려 드립니다. 궁금한 점은 언제든 지점으로 물어보세요.</p></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="w">
+    <span class="logo">타이어<span style="color:var(--y)">블랙홀</span></span>
+    <p>대구·경북 10개 지점 · 현풍 · 화원 · 칠곡 · 팔달 · 유통 · 신암 · 경산(경산IC) · 압량 · 하양 · 영천 · 365일 영업</p>
+    <p>사진은 각 지점이 네이버 플레이스에 올린 매장 사진이며, 차량 번호판은 가렸습니다. 지점 정보는 네이버 플레이스 기준(2026년 12월 확인)입니다. 가격·행사는 지점마다 다를 수 있으니 방문 전 지점에 확인해 주세요.</p>
+  </div>
+</footer>
+
+<script>
+{
+const IMG = n => 'img/' + n + '.jpg';
+
+const mv = document.getElementById('mv');
+const mvBtn = document.getElementById('mvBtn');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const setBtn = () => { mvBtn.textContent = mv.paused ? '재생' : '일시정지'; mvBtn.setAttribute('aria-pressed', mv.paused); };
+mv.addEventListener('play', setBtn);
+mv.addEventListener('pause', setBtn);
+mvBtn.addEventListener('click', () => { if (mv.paused) mv.play().catch(() => {}); else mv.pause(); });
+if (!still) mv.play().catch(setBtn);
+setBtn();
+
+const SV = [
+  ['chilgok_7', '타이어 교체', '한국·금호·넥센부터 수입 타이어까지. 차와 운전 습관에 맞는 타이어를 골라 드립니다.'],
+  ['chilgok_5', '3D 휠얼라인먼트', '핸들이 한쪽으로 쏠리거나 타이어가 한쪽만 닳으면 3D 장비로 각도를 재고 맞춥니다.'],
+  ['chilgok_6', '엔진오일 · 배터리', '타이어 교체하러 온 김에 엔진오일과 배터리 상태도 함께 확인할 수 있습니다.'],
+  ['chilgok_4', '펑크 수리 · 위치 교환 · 밸런스', '갑자기 바람이 빠졌을 때, 앞뒤 마모가 다를 때, 주행 중 떨림이 있을 때 들러 주세요.'],
+  ['gyeongsan_6', '정밀 측정 결과 확인', '얼라인먼트 측정값을 화면으로 같이 보면서 무엇을 조정했는지 설명해 드립니다.'],
+  ['chilgok_9', '편한 고객 대기실', '작업하는 동안 쉬실 수 있는 대기 공간이 있습니다. 일부 지점은 통유리로 작업 과정을 볼 수 있습니다.']
+];
+document.getElementById('sv').innerHTML = SV.map(([img, t, d]) =>
+  `<article><img src="${IMG(img)}" alt="${t} 매장 사진" loading="lazy"><div><h3>${t}</h3><p>${d}</p></div></article>`).join('');
+
+const RV = [
+  ['친절', '펑크나서 들어왔는데 설명도 잘해주시고 매우 친절하시네요', '화원점', '네이버 방문자 리뷰'],
+  ['꼼꼼', '꼼꼼하게 점검도 잘해주시고 … 여기만 찾게되는거 같아요', '영천점', '네이버 방문자 리뷰'],
+  ['대기 없이', '예약하고 방문해서 대기 없이 바로 타이어 교체해서 편했어요', '칠곡점', '네이버 방문자 리뷰'],
+  ['주말에도', '주말에 열린곳이 있어 다행… 사장님도 친절하셨어요', '경산점(경산IC)', '블로그 후기', 'https://m.blog.naver.com/minjeong327/223086961193'],
+  ['눈으로 확인', '통유리라 내 타이어 작업 … 실시간으로 확인도 가능합니다', '경산점(경산IC)', '블로그 후기', 'https://m.blog.naver.com/s_office3/222073748578'],
+  ['신속', '친절하고 신속한 정비', '경산점', '네이버 방문자 리뷰']
+];
+document.getElementById('rvs').innerHTML = RV.map(([k, q, s, c, u]) =>
+  `<figure><span class="k">${k}</span><blockquote>“${q}”</blockquote><figcaption><b>${s}</b> · ${u ? `<a href="${u}" target="_blank" rel="noopener">${c}</a>` : c}</figcaption></figure>`).join('');
+
+// 10개 지점: 네이버 플레이스에서 확인 (2026-12-23). [이름, 지역, 네이버 등록명, 주소, 사진, 전화, 플레이스 ID]
+const ST = [
+  ['현풍점', '대구', '타이어블랙홀 현풍점', '대구 달성군 현풍읍 현풍중앙로 2', null, '053-616-1003', '1995383316'],
+  ['화원점', '대구', '타이어블랙홀 화원점', '대구 달성군 화원읍 비슬로 2484 (화남파출소 옆)', 'hwawon_2', '053-631-4040', '844694059'],
+  ['칠곡점', '대구', '타이어블랙홀 칠곡점', '대구 북구 매천로 202', 'chilgok_3', '0507-1396-1127', '1754231835'],
+  ['팔달점', '대구', '타이어블랙홀 팔달점', '대구 북구 팔달로 83', 'paldal_3', '053-267-5855', '2049695923'],
+  ['유통점', '대구', '타이어블랙홀 유통단지점', '대구 북구 호국로 9', 'yutong_2', '053-384-8755', '1104801910'],
+  ['신암점', '대구', '타이어테크 신암복현점', '대구 동구 동북로 302', null, '053-942-1235', '2052246275'],
+  ['경산점', '경산', '타이어블랙홀 경산IC점', '경북 경산시 진량읍 대학로 942', 'gyeongsan_1', '053-853-2244', '1232885919'],
+  ['압량점', '경산', '타이어파는사람들', '경북 경산시 압량읍 대학로 526', null, '053-716-5100', '1596389958'],
+  ['하양점', '경산', '더타이어샵 경산하양점', '경북 경산시 하양읍 대경로 792', null, '053-857-1235', '2013539857'],
+  ['영천점', '영천', '타이어블랙홀 영천점', '경북 영천시 영화로 374', 'yeongcheon_2', '054-335-0055', '649494371']
+];
+const map = id => 'https://map.naver.com/p/entry/place/' + id;
+const stEl = document.getElementById('st');
+function drawStores(area) {
+  stEl.innerHTML = ST.filter(s => area === '전체' || s[1] === area).map(([n, a, nv, ad, img, tel, id]) =>
+    `<article>
+      <div class="ph">${img ? `<img src="${IMG(img)}" alt="${nv} 매장 외관" loading="lazy">` : `<span class="no">${n}</span>`}</div>
+      <div class="bd">
+        <h3>${n}</h3>
+        <span class="nv">${nv}</span>
+        <span class="ar">${ad}</span>
+        <span class="tel"><a href="tel:${tel.replace(/-/g, '')}">${tel}</a></span>
+        <span class="go"><a href="${map(id)}" target="_blank" rel="noopener">네이버 지도에서 보기</a></span>
+      </div>
+    </article>`).join('');
+}
+const AREAS = ['전체', '대구', '경산', '영천'];
+const chips = document.getElementById('chips');
+chips.innerHTML = AREAS.map((a, i) => {
+  const c = a === '전체' ? ST.length : ST.filter(s => s[1] === a).length;
+  return `<button type="button" id="area-${i}" data-a="${a}" aria-pressed="${i === 0}">${a} ${c}</button>`;
+}).join('');
+chips.addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  drawStores(b.dataset.a);
+});
+drawStores('전체');
+}
+</script>
+</body>
+</html>
